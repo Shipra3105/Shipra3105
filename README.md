@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shipra%20Shankhwar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer&descAlignY=55&descAlign=50&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;450%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;Open+to+Jobs+%26+Freelance+%F0%9F%92%BC" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;450%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;Open+to+Jobs+%26+Freelance+%F0%9F%92%BC" alt="Typing SVG" />
 
 <br/>
 
