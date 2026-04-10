@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shipra-shankhwar-090590207/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shipra3105)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shankhwarshipra2001)
 [![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/shipra_shakya_5ebf9808e2a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shiprashakya2001@gmail.com)
 
@@ -159,7 +159,7 @@ class Shipra:
 
 I enjoy breaking down complex concepts into simple, developer-friendly content.
 
-📝 Published on **[Medium](https://medium.com/)** and **[Dev.to](https://dev.to/shipra_shakya_5ebf9808e2a)**
+📝 Published on **[Medium](https://medium.com/@shankhwarshipra2001)** and **[Dev.to](https://dev.to/shipra_shakya_5ebf9808e2a)**
 
 **Topics I have covered so for:**
 - React Architecture & Best Practices
