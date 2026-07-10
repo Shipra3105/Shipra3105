@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shipra%20Shankhwar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer&descAlignY=55&descAlign=50&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;450%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;Open+to+Jobs+%26+Freelance+%F0%9F%92%BC" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1800&pause=500&color=6E40C9&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=Full-Stack+Developer;React+%E2%80%A2+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;500%2B+LeetCode+Problems+Solved;Open+to+Jobs+%26+Freelance" alt="Typing SVG" />
 
 <br/>
 
@@ -23,22 +23,28 @@
 ```python
 class Shipra:
     role        = "Software Engineer"
-    stack       = ["React", "Next.js", "Flutter", "Python", "Django"]
     experience  = "2+ years"
-    focus       = ["Full-Stack Development", "System Design", "Performance Optimization"]
-    leetcode    = "450+ problems solved"
+    focus       = ["System Design", "Scalable Architecture", "Offline-First Apps"]
+    leetcode    = "500+ problems solved"
     open_to     = ["Full-Time Roles", "Freelance Projects"]
     writing_on  = ["Medium", "Dev.to"]
+
+class Skills:
+    languages   = ["JavaScript (ES6+)", "TypeScript", "Java (Spring Boot)", "Dart", "Python (Django)"]
+    frontend    = ["React.js", "Next.js", "Redux", "Hooks API", "Tailwind CSS", "Flutter"]
+    backend     = ["Node.js", "Express.js", "Spring Boot", "Spring MVC", "REST APIs",
+                    "Microservices", "Multithreading", "Auth & OAuth", "Django"]
+    databases   = ["MongoDB", "PostgreSQL", "Hive"]
+    tools       = ["Git", "AG Grid", "Azure", "Postman", "Jira", "Agile"]
+    core_skills = ["MERN Stack", "Full-Stack Dev", "API Integration",
+                    "State Management", "Performance Optimization", "Responsive UI/UX"]
 ```
 
-- 💻 **Software Engineer** with **2+ years** of experience building scalable web & mobile applications
-- 🌍 Worked on **large-scale international and government projects** used by millions
-- ⚡ Strong focus on **performance optimization, offline-first architecture, and real-time systems**
-- 🏗️ Practicing **System Design** for building scalable, distributed applications
-- 🧩 Solved **450+ problems on LeetCode** — sharpening DSA and problem-solving skills
-- ✍️ Technical writer sharing knowledge on **React, Redux, and scalable project architecture**
-- 💼 **Currently open to full-time roles and freelance opportunities**
-
+- 💻 Building scalable web & mobile apps used in **large-scale international and government projects**
+- ⚡ Focused on **performance optimization, offline-first architecture, and real-time systems**
+- 🏗️ Practicing **System Design** — scalability, distributed systems, CAP theorem
+- ✍️ Writing on **React, Redux, and scalable project architecture**
+- 💼 **Open to full-time roles and freelance work**
 ---
 
 ## 🧠 Tech Stack
@@ -118,11 +124,11 @@ class Shipra:
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-450%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/shipra7964/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-500%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/shipra7964/)
 
 </div>
 
-- 🔢 Solved **450+ problems** across arrays, trees, graphs, DP, and more
+- 🔢 Solved **500+ problems** across arrays, trees, graphs, DP, and more
 - 🏛️ Studying **System Design** concepts — scalability, distributed systems, CAP theorem, design patterns.....
 - 🎯 Focused on writing clean, optimal solutions with strong time/space complexity analysis
 
@@ -132,6 +138,8 @@ class Shipra:
 
 - 🏛️ Advanced **System Design** for distributed and scalable applications
 - 🧩 Consistently grinding **LeetCode** for DSA mastery
+- 🤖 Exploring **AI/LLM Engineering** — LangChain, LangGraph, RAG pipelines, and prompt engineering
+- 🧠 Building hands-on projects with **LLMs** to understand agentic workflows and tool-calling
 
 ---
 
@@ -169,24 +177,12 @@ I enjoy breaking down complex concepts into simple, developer-friendly content.
 - Full-Stack Development Patterns
 - ...(many more in future)
 
----
 
-## 📊 GitHub Stats
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Shipra3105&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shipra3105&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</div>
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Shipra3105&theme=tokyonight&hide_border=true" alt="Shipra3105" />
-</div>
-
----
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%"/>
 
-⭐ **Always building. Always learning. Always shipping.**
+⭐ ** From 500+ LeetCode grinds to production-scale systems — always leveling up.**
 
 </div>
