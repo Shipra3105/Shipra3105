@@ -149,7 +149,6 @@ class Shipra:
 |---|---|---|
 | Meta Frontend Developer Professional Certificate | Coursera | — |
 | [Fundamentals of Artificial Intelligence](https://www.credly.com/earner/earned/share/d106ed99-9148-4c09-8a83-f43f2e833eef) | IBM | Credly ✅ |
-| IBM AI Fundamentals | IBM | — |
 | [DRDO Internship](https://drive.google.com/open?id=1k4T5MrPZ8QtqSHyjMMzr61uu-3aBH0Bs&usp=drive_copy) | DRDO | Drive 📄 |
 | [Fynii Internship](https://drive.google.com/open?id=18wKeSUF8NtifIAlDksNq5pd8seiiZNKv&usp=drive_copy) | Fynii | Drive 📄 |
 | [Pepcoding Internship](https://drive.google.com/file/d/1YX2aDG3zoxlnvQcSyZdnk8komBryrkM6/view?usp=sharing) | Pepcoding | Drive 📄 |
